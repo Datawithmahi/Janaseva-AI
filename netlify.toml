@@ -1,0 +1,5 @@
+[build]
+  # Install dependencies as part of the build so `vite` is always available,
+  # even in environments where the automatic install step is skipped.
+  command = "npm ci --no-audit --no-fund && npm run build"
+  publish = "dist"
